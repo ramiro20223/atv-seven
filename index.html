@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" type="text/css" href="style.css" />
+</head>
+<body>
+<form id="form">
+    <fieldset>
+    <legend>fila de cadastro</legend>
+
+    <label for="nome">nome:
+        <input text
+            type="text"
+            placeholder="informe seu nome"
+            required
+            id="nome"
+            class="caixa_entrada">
+    </label>
+<br>
+    <legend></legend>
+
+    <label for="normal">normal
+        <input 
+            type="radio"
+            name="tipo_atendimento"
+            id="normal"
+            value="normal"
+            class="caixa_entrada">
+    </label>
+
+    <label for="prioridade">prioridade
+        <input
+            type="radio"
+            name="tipo_atendimento"
+            id="prioridade"
+            value="prioridade"
+            class="caixa_entrada">
+    </label>
+<br>
+<button type="submit">cadastrar</button>
+
+    </fieldset>
+
+    <fieldset>
+        <legend>lista</legend>
+
+        <div id="resultado_espera"></div>
+
+    </fieldset>
+    <br>
+    <input type="button"
+    id="botao_atender"
+    onclick="atende()"
+    value="atendimento">
+
+    
+</form>
+
+
+    <script src="index.js">
+        
+    </script>
+</body>
+</html>
